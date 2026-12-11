@@ -9,8 +9,8 @@
 
 ## 在线体验
 
-- [产品作品集](https://zhixu-showcase.hujy-0525.chatgpt.site/)
-- [3 分钟引导演示](https://zhixu-showcase.hujy-0525.chatgpt.site/walkthrough)
+- [产品作品集](https://hujy-0525.github.io/zhixu-showcase/)
+- [3 分钟引导演示](https://hujy-0525.github.io/zhixu-showcase/walkthrough.html)
 - [公开源码仓库](https://github.com/hujy-0525/zhixu)
 
 ## 30 秒看亮点
